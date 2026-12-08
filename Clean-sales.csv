@@ -1,0 +1,17 @@
+data = {
+    "date": ["2026-03-01", "2026-03-01", "2026-03-02", "2026-03-02",
+             "2026-03-03", "2026-03-03", "2026-03-04", "2026-03-04",
+             "2026-03-05", "2026-03-05", "2026-03-06", "2026-03-04",
+             "2026-03-06"],
+    "product": ["Unga", " Milk ", "BREAD", "Unga", "Milk", "Bread",
+                "Unga", "Milk", "Bread", "Sugar", "Sugar", "Unga", None],
+    "price": ["KES 90", "KES 50", "KES 61", "KES 90", "KES 50", "KES 61",
+              "KES 90", "KES 50", "KES 61", "KES 100", "KES 100",
+              "KES 90", "KES 40"],
+    "quantity": [7, 6, 4, 8, 10, 5, 6, 12, np.nan, 6, 9, 6, 3],
+    "payment": ["Cash", "Cash", "M-Pesa", "M-Pesa", "M-Pesa", "M-Pesa",
+                "Cash", "M-Pesa", "M-Pesa", "Cash", "M-Pesa", "Cash", "Cash"]
+}
+
+df = pd.DataFrame(data)
+display(df)
